@@ -85,24 +85,32 @@ mode=
 netID=1234
 serialID=280811990002
 ```
+## Step 6.5: (OPTIONAL) Patching AMAuth
+By default, AMAuthd will set your system date to a different timezone. To prevent that, open `AMAuthd.exe` in a hex editor and write `0x909090909090` to file offset `0x3BB3`.
 
 ## Step 7: Replacing certificates
 In your Wangan Midnight Maximum Tune 6 folder, navigate to `data_jp\network\certs`, and replace `terminal-cert_v388.pem` and `v388-ca-cert.pem` with the `server_wangan.crt` file in the Bayshore repository.  
 Then, navigate to `data_jp\network\private` and replace `terminal-key_v388.pem` with the `server_wangan.key` file in the Bayshore repository.
 
-## Step 8: Launching Bayshore
+## Step 8: Installing Openbanapass
+Clone [OpenBanapass](https://github.com/ProjectAsakura/OpenBanapass) into a directory of your choice.  
+Then, open the .sln file in Visual Studio 2022, and select yes to the upgrade prompts, if any appear.  
+Afterwards, hit `Ctrl+Shift+B` to compile.
+Copy the generated `bngrw.dll` to WMMT6's game folder.
+
+## Step 9: Launching Bayshore
 Go to your Bayshore folder, and open a command prompt if you haven't already. Issue the command `yarn dev`.  
 This command will compile and execute Bayshore itself.  
 You'll know things worked correctly if Bayshore outputs messages about listening on specific ports.
 
-## Step 9: Launching AMAuthd
+## Step 10: Launching AMAuthd
 **Warning! AMAuthd.exe will change your computer's clock!**
 
 In the `AMCUS` folder, locate `AMAuthd.exe`. Run this file as administrator. You should see some messages appear in Bayshore's console.
 
-## Step 10: Launching the game
+## Step 11: Launching the game
 Now, you are finally ready to launch Wangan Midnight Maximum Tune 6. In TeknoParrotUi's game settings, make sure ***everything is unchecked or blank*** except for the various IPs, and set up your controller.  
 After that, launch the game, and you should be online!
 
 ## Launching the game again
-To launch the game again, simply repeat steps 8 through 10.
+To launch the game again, simply repeat steps 9 through 11.
