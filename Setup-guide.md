@@ -57,7 +57,7 @@ COMPUTER_RUNNING_BAYSHORE naominet.jp
 Clone Bayshore's repository into a directory of your choice.  
 Afterwards, copy `config.example.json` to `config.json`, and open it in your favourite text editor.  
 Change its contents to match your environment.  
-Then, run `yarn install` to install the necessary dependencies.
+Then, run `yarn install` to install the necessary dependencies, and then `yarn build_protos` to compile the game's networking definitions.
 
 ## Step 5: TeknoParrotUI setup
 Launch the compiled TeknoParrotUi.exe file *as an administrator*, and add Wangan Midnight Maximum Tune 6 as a game.  
@@ -90,16 +90,19 @@ serialID=280811990002
 In your Wangan Midnight Maximum Tune 6 folder, navigate to `data_jp\network\certs`, and replace `terminal-cert_v388.pem` and `v388-ca-cert.pem` with the `server_wangan.crt` file in the Bayshore repository.  
 Then, navigate to `data_jp\network\private` and replace `terminal-key_v388.pem` with the `server_wangan.key` file in the Bayshore repository.
 
-## Step 7: Launching Bayshore
-Go to your Bayshore folder, and open a command prompt if you haven't already. Issue the commands `yarn build_protos`, then `yarn dev`.  
-The first one will compile the protocol buffer definitions for the game, the latter will compile and execute Bayshore itself.  
+## Step 8: Launching Bayshore
+Go to your Bayshore folder, and open a command prompt if you haven't already. Issue the command `yarn dev`.  
+This command will compile and execute Bayshore itself.  
 You'll know things worked correctly if Bayshore outputs messages about listening on specific ports.
 
-## Step 8: Launching AMAuthd
+## Step 9: Launching AMAuthd
 **Warning! AMAuthd.exe will change your computer's clock!**
 
 In the `AMCUS` folder, locate `AMAuthd.exe`. Run this file as administrator. You should see some messages appear in Bayshore's console.
 
-## Step 9: Launching the game
+## Step 10: Launching the game
 Now, you are finally ready to launch Wangan Midnight Maximum Tune 6. In TeknoParrotUi's game settings, make sure ***everything is unchecked or blank*** except for the various IPs, and set up your controller.  
 After that, launch the game, and you should be online!
+
+## Launching the game again
+To launch the game again, simply repeat steps 8 through 10.
