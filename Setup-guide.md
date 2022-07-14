@@ -1,6 +1,8 @@
 # Setup guide
 This page is a high-level explanation of how to set up a Bayshore server on your own computer.
 
+### THIS PROJECT IS CURRENTLY UNSUPPORTED. DO NOT MESSAGE ANYONE FOR HELP.
+
 ## Requirements
 In order to use this service, you are required to have:
  - A computer running Microsoft [Windows 10](https://www.microsoft.com/en-gb/windows/windows-10-specifications) with a **dedicated** graphics adapter
